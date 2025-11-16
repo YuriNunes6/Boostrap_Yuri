@@ -1,0 +1,113 @@
+.navbar{
+    background-color: rgb(255, 230, 0) !important;
+}
+
+#carousel .carousel-item img{
+    height: 500px;
+}
+
+#carousel .primeiroSlide{
+    text-align: left;
+}
+
+#carousel .terceiroSlide{
+    text-align: right;
+}
+
+#carousel .carousel-indicators{
+    bottom: -10px;
+}
+
+.card-group {
+    padding: 50px;
+}
+
+.card-group .card-body{
+    text-align: center;
+}
+
+#container{
+    padding: 50px;
+}
+
+#coluna1 .Conteudo{
+    display: flex;
+    align-items: center;
+    gap: 25px;        
+}
+
+#coluna1 .titulo-texto{
+    padding-left: 250px;
+    text-align: center;
+}
+
+#coluna1 .titulo-texto h4{
+    text-align: left;
+    font-size: 50px;
+}
+
+#coluna1 .titulo-texto p{
+    font-size: 15px;
+    text-align: left;
+}
+
+#coluna2 .Conteudo{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-direction: row-reverse;     
+} 
+
+#coluna2 .titulo-texto{
+    padding-right: 250px;
+    text-align: center;
+}
+
+#coluna2 .titulo-texto h4{
+    text-align: left;
+    font-size: 50px;
+}
+
+#coluna2 .titulo-texto p{
+    font-size: 15px;
+    text-align: left;
+}
+
+#coluna3 .Conteudo{
+    display: flex;
+    align-items: center;
+    gap: 25px;        
+}
+
+#coluna3 .titulo-texto{
+    padding-left: 250px;
+    text-align: center;
+}
+
+#coluna3 .titulo-texto h4{
+    text-align: left;
+    font-size: 50px;
+}
+
+#coluna3 .titulo-texto p{
+    font-size: 15px;
+    text-align: left;
+}
+
+#rodape .conteudo-rodape{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+#rodape .btn{
+    display: flex;
+    justify-content: center;
+}
+
+#rodape .btn a{
+    color: white;
+    text-decoration: none;
+}
+

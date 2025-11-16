@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!--<button class="btn btn-primary">Clique aqui</button>-->
+  <!--Header-->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Meu Site</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contatos</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown link
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Sobre Nós</a></li>
+              <li><a class="dropdown-item" href="#">Ação 2</a></li>
+              <li><a class="dropdown-item" href="#">Ação 3</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+        <button class="btn btn-outline-success" type="submit">Buscar</button>
+      </form>
+    </div>
+  </nav>
+  <!--Carousel-->
+  <div id="carousel" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnq6Y6yDWqavxQLW_rulJgeE0br3oeE4pt9Q&s"
+          class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <div class="primeiroSlide">
+            <h5>Primeiro slide</h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam, a. Itaque corrupti voluptate magnam
+              <br>
+              sit nam ex dolorum, est a laborum deleniti! Corporis eos veritatis consequuntur aliquam neque libero
+              voluptate.
+            </p>
+            <button type="button" class="btn btn-primary">Botão 1</button>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img
+          src="https://img.freepik.com/fotos-gratis/boletim-de-papel-template-suave_1258-167.jpg?semt=ais_incoming&w=740&q=80"
+          class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Segundo slide</h5>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam, a. Itaque corrupti voluptate magnam <br>
+            sit nam ex dolorum, est a laborum deleniti! Corporis eos veritatis consequuntur aliquam neque libero
+            voluptate.</p>
+          <button type="button" class="btn btn-primary">Botão 2</button>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6RAnit7-4gvH5zyGa4jud2MD5VMpxckgwtA&s"
+          class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <div class="terceiroSlide">
+            <h5>Terceiro slide</h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam, a. Itaque corrupti voluptate magnam
+              <br>
+              sit nam ex dolorum, est a laborum deleniti! Corporis eos veritatis consequuntur aliquam neque libero
+              voluptate.
+            </p>
+            <button type="button" class="btn btn-primary">Botão 3</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!--Cards-->
+  <div class="card-group">
+    <div class="card">
+      <img
+        src="https://img.freepik.com/fotos-premium/circulo-preto-geometrico-abstrato-isolado-no-fundo-branco_379858-15273.jpg?semt=ais_incoming&w=740&q=80"
+        class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Conteúdo 1</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam possimus eveniet ad
+          officiis minus commodi ipsam consequatur, <br>
+          corporis necessitatibus officia, tempore pariatur ratione excepturi voluptates recusandae totam adipisci
+          facere voluptatibus!</p>
+        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+        <button type="button" class="btn btn-primary">Ler Mais</button>
+      </div>
+    </div>
+    <div class="card">
+      <img
+        src="https://img.freepik.com/fotos-premium/circulo-preto-geometrico-abstrato-isolado-no-fundo-branco_379858-15273.jpg?semt=ais_incoming&w=740&q=80"
+        class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Conteúdo 2</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam possimus eveniet ad
+          officiis minus commodi ipsam consequatur, <br>
+          corporis necessitatibus officia, tempore pariatur ratione excepturi voluptates recusandae totam adipisci
+          facere voluptatibus!</p>
+        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+        <button type="button" class="btn btn-primary">Ler Mais</button>
+      </div>
+    </div>
+    <div class="card">
+      <img
+        src="https://img.freepik.com/fotos-premium/circulo-preto-geometrico-abstrato-isolado-no-fundo-branco_379858-15273.jpg?semt=ais_incoming&w=740&q=80"
+        class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Conteúdo 3</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam possimus eveniet ad
+          officiis minus commodi ipsam consequatur, <br>
+          corporis necessitatibus officia, tempore pariatur ratione excepturi voluptates recusandae totam adipisci
+          facere voluptatibus!</p>
+        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+        <button type="button" class="btn btn-primary">Ler Mais</button>
+      </div>
+    </div>
+  </div>
+
+  <!--Colunas-->
+  <div id="container">
+    <div class="row align-items-start">
+      <div id="coluna1">
+        <div class="Conteudo">
+          <div class="titulo-texto">
+            <h4>Título 1</h4>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Assumenda provident ipsam similique, <br>
+              tempora recusandae mollitia rem nihil quia ipsa magni a cumque, officiis dicta eaque aperiam <br>
+              laboriosam quaerat eos nisi.</p>
+          </div>
+          <img
+            src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_500,h_500/global/377237/10/sv01/fnd/SEA/fmt/png/MB.01-Basketball-Shoes"
+            alt="imagem01">
+        </div>
+      </div>
+      <div id="coluna2">
+        <div class="Conteudo">
+          <div class="titulo-texto">
+            <h4>Título 2</h4>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Assumenda provident ipsam similique, <br>
+              tempora recusandae mollitia rem nihil quia ipsa magni a cumque, officiis dicta eaque aperiam <br>
+              laboriosam quaerat eos nisi.</p>
+          </div>
+          <img
+            src="https://static.nbastore.in/resized/500X500/463/nike-lebron-witness-8-ep-basketball-shoes-orangethunder-blue-laser-fuchsia-orange-679b54da82e90.png?format=webp"
+            alt="imagem02">
+        </div>
+      </div>
+      <div id="coluna3">
+        <div class="Conteudo">
+          <div class="titulo-texto">
+            <h4>Título 3</h4>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Assumenda provident ipsam similique, <br>
+              tempora recusandae mollitia rem nihil quia ipsa magni a cumque, officiis dicta eaque aperiam <br>
+              laboriosam quaerat eos nisi.</p>
+          </div>
+          <img src="https://m.media-amazon.com/images/I/51fLHXj8P7L._SY900_.jpg" alt="imagem04">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Rodapé-->
+  <footer id="rodape">
+    <div class="conteudoGeral">
+      <div class="conteudo-rodape">
+        <p>&copy; 2025 BootsTrapEx - Todos os direitos reservados.</p>
+        <p><a href="">Termos</a></p>
+        <p><a href="">Privacidade</a></p>
+      </div>
+      <div class="btn">
+        <button type="button" class="btn btn-primary"><a href="#">Voltar ao topo</a></button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
